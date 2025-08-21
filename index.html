@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manu Maso – CV</title>
+    <link rel="stylesheet" href="cv.css" />
+    <!-- Google Animate.css CDN for animation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #454df2;
+            color: #fff;
+            /* Animate fadeIn for body */
+            animation: fadeIn 1.2s;
+        }
+        .header {
+            background: #0a2342;
+            padding: 2rem 0 1rem 0;
+            text-align: center;
+        }
+        .header img {
+            display: block;
+            margin: 0 auto 1rem auto;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #ccc;
+            box-shadow: 0 4px 16px rgba(10,35,66,0.12);
+            transition: transform 0.3s;
+        }
+        .header img:hover {
+            transform: scale(1.05);
+        }
+        .header h1 {
+            margin: 0.5rem 0 0.2rem 0;
+            font-size: 2.3rem;
+        }
+        .header p {
+            margin: 0.2rem 0;
+            font-size: 1.1rem;
+        }
+        .contact p, .contact a {
+            color: #fff;
+            font-size: 1rem;
+        }
+        .contact a {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .section {
+            background: #87ceeb; /* sky blue */
+            color: #0a2342;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            padding: 1.5rem 1.2rem;
+            box-shadow: 0 2px 8px rgba(10,35,66,0.08);
+            /* Animate fadeInUp for sections */
+            animation: fadeInUp 1s;
+        }
+        .section h2 {
+            margin-top: 0;
+            color: #0a2342;
+        }
+        .skills {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        .skills > div {
+            flex: 1 1 200px;
+        }
+        .skills h3 {
+            color: #0a2342;
+            margin-bottom: 0.5rem;
+        }
+        .job h3 {
+            margin-bottom: 0.2rem;
+            color: #0a2342;
+        }
+        .footer {
+            background: #0a2342;
+            text-align: center;
+            padding: 1rem 0;
+            color: #fff;
+            font-size: 0.95rem;
+        }
+        ul {
+            padding-left: 1.2rem;
+        }
+        a {
+            color: #0a2342;
+        }
+        /* Animate.css keyframes fallback */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body class="animate__animated animate__fadeIn">
+    <header class="header">
+        <img src="profile.jpg" alt="Manu Maso Profile Photo" class="animate__animated animate__zoomIn" />
+        <h1>Manu Maso</h1>
+        <p>Mathematics, Statistics & Computer Science Graduate</p>
+        <div class="contact">
+            <p>📍 Waigani Christian College, Port Moresby</p>
+            <p>📞 (+675) 78337326 / 71410090</p>
+            <p>✉️ <a href="mailto:masomanu23@gmail.com">masomanu23@gmail.com</a></p>
+            <p>🌐 <a href="https://tangerine-melomakarona-faacc4.netlify.app/" target="_blank">Portfolio Website</a></p>
+        </div>
+    </header>
+
+    <main>
+        <section class="section animate__animated animate__fadeInUp">
+            <h2>Profile Summary</h2>
+            <p>I am a results-driven Computer Science graduate with hands-on experience in ICT support and teaching. I specialize in web development, technical troubleshooting, and digital literacy education. I’m seeking a full-time role where I can contribute and grow professionally.</p>
+        </section>
+
+        <section class="section animate__animated animate__fadeInUp">
+            <h2>Work Experience</h2>
+            <div class="job">
+                <h3>Full Stack Developer – NCOBA Organization</h3>
+                <p><strong>2024 – Present</strong></p>
+                <ul>
+                    <li>Developed and maintained web applications for organizational needs</li>
+                    <li>Integrated front-end and back-end technologies (HTML, CSS, JS, Python, SQL)</li>
+                    <li>Collaborated with cross-functional teams to deliver solutions</li>
+                    <li>Project link: <a href="https://ncoba.org/" target="_blank">https://ncoba.org/</a></li>
+                </ul>
+            </div>
+            <div class="job">
+                <h3>ICT Teacher & Support Officer – Waigani Christian College</h3>
+                <p><strong>March 2025 – Present</strong></p>
+                <ul>
+                    <li>Taught ICT to 300+ Grade 12 students</li>
+                    <li>Provided technical support: desktops, printers, networks</li>
+                    <li>Strengthened leadership, multitasking, and time management</li>
+                </ul>
+            </div>
+            <div class="job">
+                <h3>Website Development Project – UPNG</h3>
+                <p><strong>2024</strong></p>
+                <ul>
+                    <li>Built interactive website using HTML, CSS, JavaScript, Python</li>
+                    <li>Hosted on GitHub and deployed via Netlify</li>
+                </ul>
+            </div>
+            <div class="job">
+                <h3>Office Assistant – Department of Works</h3>
+                <p><strong>Nov 2022 – Dec 2022</strong></p>
+                <ul>
+                    <li>Troubleshot network/software issues, managed emails and printing</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section animate__animated animate__fadeInUp">
+            <h2>Education</h2>
+            <ul>
+                <li><strong>BSc in Mathematics, Statistics & Computer Science</strong> – UPNG (2019–2024), GPA: 3.50</li>
+                <li><strong>Kopen Secondary School</strong> – GPA: 3.8 (2017–2018)</li>
+                <li><strong>Anditale High School</strong> – Higher marks (2015–2016)</li>
+            </ul>
+        </section>
+
+        <section class="section animate__animated animate__fadeInUp">
+            <h2>Skills</h2>
+            <div class="skills">
+                <div>
+                    <h3>Technical Skills</h3>
+                    <ul>
+                        <li>ICT Helpdesk Support</li>
+                        <li>Database Management (Access, SQL)</li>
+                        <li>Web Development (HTML, CSS, JS, Python)</li>
+                        <li>MS Office, Office 365, Photoshop</li>
+                        <li>Software & Hardware Troubleshooting</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Public Speaking</li>
+                        <li>Leadership & Time Management</li>
+                        <li>Critical Thinking & Problem Solving</li>
+                        <li>Customer Service</li>
+                        <li>Report Writing</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section animate__animated animate__fadeInUp">
+            <h2>Certifications</h2>
+            <ul>
+                <li>📊 Introduction to Statistics for Data Science – Earn & Excel (Mar 2024)</li>
+                <li>🤖 Machine Learning – Earn & Excel (Aug 2024)</li>
+                <li>📈 Data Science for Business – Earn & Excel (Aug 2024)</li>
+            </ul>
+        </section>
+
+        <section class="section animate__animated animate__fadeInUp">
+            <h2>Extracurricular Activities</h2>
+            <ul>
+                <li>UPNG Adventist Tertiary Students Association (2019–2024)</li>
+                <li>Spiritual Leader – NCD Enga Adventist Students Association (2020–2021)</li>
+            </ul>
+        </section>
+
+        <section class="section animate__animated animate__fadeInUp">
+            <h2>References</h2>
+            <ul>
+                <li>Available upon request</li>
+                <li>Contact details for references can be provided if needed</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Updated: July 9, 2025</p>
+    </footer>
+</body>
+</html>
